@@ -12,10 +12,10 @@
   "dependencies": {
     "@conference/contracts": "workspace:*",
     "@conference/ui": "workspace:*",
-    "fflate": "0.8.3",
-    "qrcode.vue": "3.11.0",
-    "vue": "3.5.44",
-    "vue-router": "5.4.0"
+    "fflate": "0.8.4",
+    "qrcode.vue": "3.11.1",
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "6.0.10",
